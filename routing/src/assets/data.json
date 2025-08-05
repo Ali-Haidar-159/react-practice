@@ -1,0 +1,32 @@
+[
+  {
+    "id": "101",
+    "title": "HTML",
+    "body": "HTML (HyperText Markup Language) is the backbone of all websites. It provides the basic structure for web pages by using elements like headings, paragraphs, images, and links. HTML defines the content and layout of a webpage. It is not a programming language but a markup language. HTML5, the latest version, introduced semantic tags such as <header>, <footer>, <article>, and <section> to improve readability and accessibility. Without HTML, browsers would have no way to interpret the structure of a webpage."
+  },
+  {
+    "id": "102",
+    "title": "CSS",
+    "body": "CSS (Cascading Style Sheets) is a stylesheet language used to describe the visual presentation of HTML elements. CSS allows developers to control layout, colors, fonts, spacing, and animations. There are three types of CSS: inline, internal, and external, with external being the most widely used for large projects. Advanced features like Flexbox, Grid, and media queries enable responsive web design that adapts to various screen sizes and devices. CSS3 added powerful capabilities like transitions, transforms, and keyframe animations that brought life to otherwise static pages."
+  },
+  {
+    "id": "103",
+    "title": "JavaScript",
+    "body": "JavaScript is a high-level, interpreted programming language that enables interactive web development. It allows you to manipulate the DOM (Document Object Model), respond to user actions, and perform asynchronous operations like fetching data from APIs. JavaScript is supported by all modern web browsers and has become one of the core technologies of the web, alongside HTML and CSS. With ES6 and later versions, JavaScript introduced powerful features like arrow functions, promises, async/await, modules, and destructuring. JavaScript can also be used outside the browser with platforms like Node.js."
+  },
+  {
+    "id": "104",
+    "title": "React",
+    "body": "React is a JavaScript library developed by Facebook for building dynamic and responsive user interfaces. React uses a component-based architecture, where UIs are broken down into small, reusable pieces. It employs a virtual DOM to efficiently update the view whenever the application state changes. JSX, a syntax extension in React, allows HTML to be written directly inside JavaScript code. React’s ecosystem includes tools like React Router for routing, Redux for state management, and Next.js for server-side rendering. Its popularity continues to grow due to its performance and modular design."
+  },
+  {
+    "id": "105",
+    "title": "Node.js",
+    "body": "Node.js is an open-source, cross-platform runtime environment that executes JavaScript code outside of a browser. Built on Chrome's V8 engine, Node.js allows developers to build scalable and high-performance backend services. It uses a non-blocking, event-driven architecture that is ideal for building real-time applications like chat apps, streaming services, and RESTful APIs. Node.js has a vast package ecosystem through npm (Node Package Manager), making development faster and more efficient. Popular frameworks like Express.js are built on Node.js to simplify web server creation and routing."
+  },
+  {
+    "id": "106",
+    "title": "MongoDB",
+    "body": "MongoDB is a popular NoSQL database designed for scalability and flexibility. It stores data in JSON-like documents, making it easy to work with hierarchical or semi-structured data. Unlike relational databases, MongoDB doesn’t require a fixed schema, allowing developers to adapt quickly to changing requirements. MongoDB supports powerful querying, indexing, and aggregation features, and it integrates seamlessly with Node.js applications. It is widely used in modern web development stacks like MERN (MongoDB, Express, React, Node) to store and manage application data efficiently across cloud-based systems."
+  }
+]

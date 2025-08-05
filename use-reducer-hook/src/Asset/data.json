@@ -1,0 +1,14 @@
+[
+    {
+        "id" : 1 ,
+        "name" : "physics"
+    } ,
+    {
+        "id" : 2 ,
+        "name" : "math"
+    } ,
+    {
+        "id" : 3 ,
+        "name" : "ict"
+    } 
+]

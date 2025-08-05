@@ -1,0 +1,22 @@
+{
+    "users" : [
+
+        {
+            "ID" : 101 ,
+            "name" : "Ali" ,
+            "subjects" : ["Bengali" , "English" , "Hindi"]
+        } ,
+        {
+            "ID" : 102 ,
+            "name" : "Haidar" ,
+            "subjects" : ["Bengali" , "English" , "Arabic"]
+        } ,
+        {
+            "ID" : 101 ,
+            "name" : "Kabir" ,
+            "subjects" : ["Bengali" , "English" , "Tamil"]
+        } 
+
+
+    ]
+}
